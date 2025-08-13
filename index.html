@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ohana Card Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>เกมไพ่ Ohana</h1>
+        <p>คลิกที่สำรับไพ่เพื่อจั่ว</p>
+        
+        <div class="card-area">
+            <div id="deck" class="card back" title="คลิกเพื่อจั่วไพ่"></div>
+            <div id="drawn-card-container">
+                </div>
+        </div>
+        
+        <div id="command-area">
+            <h2>คำสั่ง:</h2>
+            <p id="command-text">กด "เริ่มเกม" เพื่อเริ่ม</p>
+        </div>
+
+        <button id="startButton">เริ่มเกม</button>
+        <button id="drawButton" class="hidden">จั่วไพ่</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

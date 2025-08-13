@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #333;
+    color: #f0f0f0;
+    margin: 0;
+    text-align: center;
+}
+
+.game-container {
+    background: #444;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    width: 90%;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    color: #ffd700;
+}
+
+p {
+    margin-top: 0;
+    font-size: 1.1em;
+}
+
+.card-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    margin: 30px 0;
+}
+
+.card {
+    width: 120px;
+    height: 180px;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease-in-out;
+}
+
+.back {
+    background-color: #f0f0f0;
+    cursor: pointer;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%"><rect width="100%" height="100%" fill="%23f0f0f0"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" fill="%23444">OHANA</text></svg>');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+/* เพิ่มในไฟล์ style.css */
+
+.front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ทำให้รูปภาพพอดีกับการ์ดโดยไม่บิดเบี้ยว */
+    border-radius: 10px;
+}
+
+.front {
+    background-color: white;
+    border: 2px solid #555;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 2em;
+    color: #333;
+}
+
+.rank {
+    font-weight: bold;
+}
+
+.suit {
+    font-size: 1.5em;
+    align-self: flex-end;
+}
+
+#drawn-card-container {
+    margin-left: 20px;
+}
+
+#command-area {
+    background: #555;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#command-text {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #e6e6e6;
+    min-height: 50px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+#startButton {
+    background-color: #28a745;
+    color: white;
+}
+
+#startButton:hover {
+    background-color: #218838;
+}
+
+#drawButton {
+    background-color: #007bff;
+    color: white;
+}
+
+#drawButton:hover {
+    background-color: #0056b3;
+}
+
+.hidden {
+    display: none;
+}
